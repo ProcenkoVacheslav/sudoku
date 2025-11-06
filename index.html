@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="https://play-lh.googleusercontent.com/SxcWjTNXabOhA-h59hQNyv8xCZoiM7WjOglDcftXes1vq2LbSHvZBvnCenXBuMMAX3Q" type="image/x-icon">
+
+    <title>Sudoku</title>
+</head>
+<body>
+    
+    <div id="header">
+        <h1>Классический Судоку</h1>
+        <hr>
+        <p id="error">Ошибок <span id="error-counter">0</span>/3</p>
+    </div>
+
+    <div id="start-menu">
+        <h1 class="difficultie-text">Выберите сложность</h1>
+        <div id="difficulties-block">
+
+        </div>
+        <p id="start-game-button">Начать</p>
+    </div>
+    <div style="display: none;" id="end-menu">
+        <h1 id="game-over-text"></h1>
+        <p id="retry-button">Пробовать ещё раз</p>
+    </div>
+
+    <div id="board">
+        
+    </div>
+    <div id="digits">
+
+    </div>
+    <div id="counts">
+
+    </div>
+    <div id="tools">
+        <div>
+            <i class="ri-eraser-line tool-button"></i>
+        </div>
+        <div>
+            <i class="ri-reply-line tool-button"></i>
+        </div>
+        <div>
+            <i class="ri-pencil-line tool-button"></i>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
